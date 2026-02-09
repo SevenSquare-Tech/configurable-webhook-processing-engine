@@ -6,6 +6,8 @@ A production-grade, configurable webhook processing engine built with TypeScript
 It supports multiple webhook providers via adapters, secure verification, retries, structured
 logging, persistence, and a CLI for management and debugging.
 
+[A Complete Guide to Create a Configurable Webhook Processing Engine in NodeJs.](https://www.sevensquaretech.com/build-configurable-webhook-processing-engine-nodejs-with-code)
+
 ---
 
 ## FEATURES
